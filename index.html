@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mehmet Çalık | Kişisel Antrenör</title>
+  <meta name="description" content="Mehmet Çalık ile limitlerini kır. Kişiselleştirilmiş antrenman, beslenme koçluğu ve hedef odaklı online takip." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <svg id="noise-overlay" aria-hidden="true">
+    <filter id="noise-filter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4" stitchTiles="stitch"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#noise-filter)" />
+  </svg>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">M<span class="dot">.</span>ÇALIK</a>
+      <ul class="nav-links">
+        <li><a href="#about">Hakkımda</a></li>
+        <li><a href="#services">Hizmetler</a></li>
+        <li><a href="#packages">Paketler</a></li>
+        <li><a href="#gallery">Galeri</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav" id="cta-nav">Ücretsiz Görüşme</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menüyü Aç">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about">Hakkımda</a>
+      <a href="#services">Hizmetler</a>
+      <a href="#packages">Paketler</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#contact" class="mobile-cta">Ücretsiz Görüşme</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2070&q=90" alt="Gym hero" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Stat pills floating -->
+    <div class="hero-stat hero-stat--1" data-animate="fade-up">
+      <span class="stat-num">8+</span>
+      <span class="stat-label">Yıl Deneyim</span>
+    </div>
+    <div class="hero-stat hero-stat--2" data-animate="fade-up">
+      <span class="stat-num">300+</span>
+      <span class="stat-label">Dönüşüm</span>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-animate="fade-up">Kişisel Antrenör & Performans Koçu</p>
+      <h1 data-animate="fade-up">
+        <span class="h1-line">LİMİTLERİNİ</span>
+        <span class="h1-line accent-line">KIR.</span>
+      </h1>
+      <p class="hero-sub" data-animate="fade-up">
+        Bilimsel metodoloji. Bireysel program. Kalıcı sonuç.<br>
+        Gerçek dönüşüm seni bekliyor.
+      </p>
+      <div class="hero-ctas" data-animate="fade-up">
+        <a href="#contact" class="btn btn--primary">Hemen Başla</a>
+        <a href="#packages" class="btn btn--ghost">Paketleri İncele</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">KAYDIRIN</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=85" alt="Mehmet Çalık antrenör" loading="lazy" />
+          <div class="about-badge">
+            <span class="badge-num">300+</span>
+            <span class="badge-label">Başarılı Üye</span>
+          </div>
+          <!-- Decorative lines -->
+          <div class="about-deco-line about-deco-line--h"></div>
+          <div class="about-deco-line about-deco-line--v"></div>
+        </div>
+
+        <div class="about-text">
+          <p class="section-eyebrow">BEN KİMİM</p>
+          <h2 class="section-title">Antrenman <em>bilim</em>,<br>sonuç <em>sanat</em>.</h2>
+          <p>Spor bilimi alanında 8 yılı aşkın tecrübem ve yüzlerce bireysel dönüşümle edindiğim pratik bilgiyle, her müşterimin fiziğini ve hedeflerini özel olarak analiz ediyorum.</p>
+          <p>Formül basit: doğru yük, doğru beslenme, doğru zihin. Ama uygulamak için doğru koça ihtiyacın var.</p>
+
+          <div class="about-credentials">
+            <div class="credential">
+              <span class="credential-icon">🏋️</span>
+              <span>NASM Sertifikalı PT</span>
+            </div>
+            <div class="credential">
+              <span class="credential-icon">🥗</span>
+              <span>Sporcu Beslenmesi Uzmanı</span>
+            </div>
+            <div class="credential">
+              <span class="credential-icon">📊</span>
+              <span>Vücut Kompozisyon Analisti</span>
+            </div>
+            <div class="credential">
+              <span class="credential-icon">💻</span>
+              <span>Online Koçluk Uzmanı</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn--primary">Ücretsiz Tanışma Görüşmesi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ STATS BAND ═══════════════ -->
+  <section id="stats-band">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-big" data-count="300">0</span>
+          <span class="stat-suffix">+</span>
+          <p>Dönüşüm Hikayesi</p>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-big" data-count="8">0</span>
+          <span class="stat-suffix">yıl</span>
+          <p>Sektör Deneyimi</p>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-big" data-count="97">0</span>
+          <span class="stat-suffix">%</span>
+          <p>Müşteri Memnuniyeti</p>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-big" data-count="12">0</span>
+          <span class="stat-suffix">hafta</span>
+          <p>Ortalama Dönüşüm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SERVICES ═══════════════ -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">HİZMETLERİM</p>
+        <h2 class="section-title">Sana özel <em>sistem</em>.</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card" data-index="01">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 24h6m24 0h6M12 24l4-8 8 16 6-12 4 8"/>
+            </svg>
+          </div>
+          <span class="service-num">01</span>
+          <h3>Kişisel Antrenman</h3>
+          <p>Vücut analizinize ve hedeflerinize göre tasarlanmış, haftalık güncellenen tam program. Birebir veya online seçeneğiyle.</p>
+          <div class="service-tags">
+            <span>Güç</span><span>Hypertrophy</span><span>Cardio</span>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="02">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="18"/><path d="M24 12v12l8 4"/>
+            </svg>
+          </div>
+          <span class="service-num">02</span>
+          <h3>Beslenme Koçluğu</h3>
+          <p>Makro hesaplama, yemek planı ve biyo-bireysel beslenme stratejisiyle maksimum adaptasyon.</p>
+          <div class="service-tags">
+            <span>Makro</span><span>Takviye</span><span>Meal Prep</span>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card" data-index="03">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="8" y="8" width="32" height="32" rx="4"/><path d="M16 24h16M24 16v16"/>
+            </svg>
+          </div>
+          <span class="service-num">03</span>
+          <h3>Online Takip</h3>
+          <p>Haftalık check-in videoları, ilerleme fotoğrafı analizi ve 24/7 WhatsApp destek hattıyla her adımda yanındayım.</p>
+          <div class="service-tags">
+            <span>Video Analiz</span><span>WhatsApp</span><span>Haftalık Revizyon</span>
+          </div>
+          <div class="service-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TRANSFORMATION ═══════════════ -->
+  <section id="transformation">
+    <div class="transformation-bg">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=2070&q=85" alt="Transformation background" />
+      <div class="transformation-overlay"></div>
+    </div>
+    <div class="container transformation-content">
+      <p class="section-eyebrow light">FELSEFE</p>
+      <h2 class="transformation-title">
+        Diğerleri sana <span class="strike">antrenmanlık</span> satar.<br>
+        Ben sana <em class="accent-text">dönüşüm</em> yaşatırım.
+      </h2>
+      <p class="transformation-sub">Standart programlar standart sonuçlar üretir. Senin vücudun, senin hedeflerin, senin programın olacak.</p>
+      <a href="#contact" class="btn btn--primary">Dönüşümünü Başlat</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PACKAGES ═══════════════ -->
+  <section id="packages">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">PAKETLER</p>
+        <h2 class="section-title">Hedefine göre <em>seç</em>.</h2>
+      </div>
+
+      <div class="packages-grid">
+        <!-- Starter -->
+        <div class="package-card">
+          <div class="package-header">
+            <span class="package-tier">Başlangıç</span>
+            <div class="package-price">
+              <span class="price-amount">₺2.500</span>
+              <span class="price-period">/ ay</span>
+            </div>
+          </div>
+          <ul class="package-features">
+            <li><span class="check">✓</span> Aylık antrenman programı</li>
+            <li><span class="check">✓</span> Beslenme rehberi</li>
+            <li><span class="check">✓</span> Haftalık check-in (1×)</li>
+            <li><span class="check">✓</span> WhatsApp destek</li>
+            <li class="muted"><span class="cross">✗</span> Video analiz</li>
+            <li class="muted"><span class="cross">✗</span> Takviye rehberliği</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost package-btn">Başla</a>
+        </div>
+
+        <!-- Pro (Featured) -->
+        <div class="package-card package-card--featured">
+          <div class="package-badge">EN POPÜLER</div>
+          <div class="package-header">
+            <span class="package-tier">Pro</span>
+            <div class="package-price">
+              <span class="price-amount">₺4.500</span>
+              <span class="price-period">/ ay</span>
+            </div>
+          </div>
+          <ul class="package-features">
+            <li><span class="check">✓</span> Haftalık güncel program</li>
+            <li><span class="check">✓</span> Tam beslenme planı</li>
+            <li><span class="check">✓</span> Haftalık check-in (2×)</li>
+            <li><span class="check">✓</span> WhatsApp 24/7 destek</li>
+            <li><span class="check">✓</span> Video form analizi</li>
+            <li><span class="check">✓</span> Takviye rehberliği</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary package-btn">Hemen Başla</a>
+        </div>
+
+        <!-- Elite -->
+        <div class="package-card">
+          <div class="package-header">
+            <span class="package-tier">Elite</span>
+            <div class="package-price">
+              <span class="price-amount">₺7.500</span>
+              <span class="price-period">/ ay</span>
+            </div>
+          </div>
+          <ul class="package-features">
+            <li><span class="check">✓</span> Günlük antrenman takibi</li>
+            <li><span class="check">✓</span> Tam beslenme + meal prep</li>
+            <li><span class="check">✓</span> Günlük check-in</li>
+            <li><span class="check">✓</span> WhatsApp 24/7 öncelikli</li>
+            <li><span class="check">✓</span> Canlı video seans (2×)</li>
+            <li><span class="check">✓</span> Kan tahlili değerlendirme</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost package-btn">Başla</a>
+        </div>
+      </div>
+
+      <p class="packages-note">* Tüm paketler için ücretsiz tanışma görüşmesi mevcuttur. Fiyatlar 3 aylık taahhütle geçerlidir.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">REFERANSLAR</p>
+        <h2 class="section-title">Onlar <em>yaşadı</em>.</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"3 ayda 14 kg verip kasımı korudum. Mehmet'in programı gerçekten işe yarıyor — diyet değil, yaşam tarzı değişikliği."</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/60?img=12" alt="Burak K." loading="lazy" />
+            <div>
+              <strong>Burak K.</strong>
+              <span>12 Haftalık Pro Program</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card testimonial-card--accent">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Online olmasına rağmen yüz yüze gibi hissettiren tek koç. Her soruya anında dönüyor, form analizleri harikulade."</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/60?img=47" alt="Esra M." loading="lazy" />
+            <div>
+              <strong>Esra M.</strong>
+              <span>Elite Online Koçluk</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Spora sıfırdan başladım, 6 ayda vücudumu tanıyamaz hale geldim. Beslenme programı da çok değerliydi, rekabetçi olmayan bir fiyata."</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/60?img=32" alt="Alper Ü." loading="lazy" />
+            <div>
+              <strong>Alper Ü.</strong>
+              <span>6 Aylık Başlangıç Paketi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ GALLERY ═══════════════ -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">GALERİ</p>
+        <h2 class="section-title">Sonuçlar <em>konuşur</em>.</h2>
+      </div>
+
+      <div class="gallery-masonry">
+        <div class="gallery-item gallery-item--tall">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=600&q=80" alt="Antrenman 1" loading="lazy" />
+          <div class="gallery-overlay"><span>Güç Antrenmanı</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1605296867424-35fc25c9212a?auto=format&fit=crop&w=600&q=80" alt="Antrenman 2" loading="lazy" />
+          <div class="gallery-overlay"><span>Kalistenik</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?auto=format&fit=crop&w=600&q=80" alt="Antrenman 3" loading="lazy" />
+          <div class="gallery-overlay"><span>Beslenme</span></div>
+        </div>
+        <div class="gallery-item gallery-item--wide">
+          <img src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?auto=format&fit=crop&w=900&q=80" alt="Antrenman 4" loading="lazy" />
+          <div class="gallery-overlay"><span>Fonksiyonel Fitness</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=600&q=80" alt="Antrenman 5" loading="lazy" />
+          <div class="gallery-overlay"><span>Cardio & HIIT</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="section-eyebrow">İLETİŞİM</p>
+          <h2 class="section-title">Konuşalım.</h2>
+          <p class="contact-desc">Hedefinizi anlatın, size özel yol haritanızı birlikte çizelim. İlk görüşme tamamen ücretsiz.</p>
+
+          <div class="contact-methods">
+            <a href="https://wa.me/905001234567" class="contact-method" target="_blank" rel="noopener">
+              <div class="contact-method-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.371 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.83L0 24l6.338-1.5A11.94 11.94 0 0012 24c6.629 0 12-5.373 12-12S18.629 0 12 0zm0 21.818a9.818 9.818 0 01-5.003-1.37l-.36-.213-3.713.879.938-3.617-.235-.374A9.819 9.819 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z"/></svg>
+              </div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+90 500 123 45 67</span>
+              </div>
+            </a>
+            <a href="https://instagram.com/mehmetcalik.pt" class="contact-method" target="_blank" rel="noopener">
+              <div class="contact-method-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </div>
+              <div>
+                <strong>Instagram</strong>
+                <span>@mehmetcalik.pt</span>
+              </div>
+            </a>
+            <a href="mailto:info@mehmetcalik.com" class="contact-method">
+              <div class="contact-method-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>E-posta</strong>
+                <span>info@mehmetcalik.com</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Adınız</label>
+                <input type="text" id="name" name="name" placeholder="Ahmet Yılmaz" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Telefon</label>
+                <input type="tel" id="phone" name="phone" placeholder="+90 5xx xxx xx xx" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">E-posta</label>
+              <input type="email" id="email" name="email" placeholder="ahmet@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="goal">Hedefiniz</label>
+              <select id="goal" name="goal">
+                <option value="">Hedefinizi seçin...</option>
+                <option>Yağ yakma & form</option>
+                <option>Kas kütlesi kazanma</option>
+                <option>Güç & performans</option>
+                <option>Genel sağlık & kondisyon</option>
+                <option>Yarışma hazırlığı</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mesajınız</label>
+              <textarea id="message" name="message" rows="4" placeholder="Kendinizden ve hedefinizden bahsedin..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+              <span>Gönder — Ücretsiz Görüşme Al</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+            <div class="form-success" id="form-success">
+              <span>✓</span> Mesajınız alındı! En kısa sürede dönüş yapacağım.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">M<span class="dot">.</span>ÇALIK</span>
+          <p>Kişisel Antrenör & Performans Koçu.<br>Limitini tanımla, sonra kır.</p>
+          <div class="footer-status">
+            <span class="status-dot"></span>
+            <span class="mono">Yeni üye kabul ediliyor</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Hizmetler</h4>
+          <a href="#services">Kişisel Antrenman</a>
+          <a href="#services">Beslenme Koçluğu</a>
+          <a href="#services">Online Takip</a>
+          <a href="#packages">Paketler</a>
+        </div>
+        <div class="footer-links">
+          <h4>Hızlı Erişim</h4>
+          <a href="#about">Hakkımda</a>
+          <a href="#testimonials">Referanslar</a>
+          <a href="#gallery">Galeri</a>
+          <a href="#contact">İletişim</a>
+        </div>
+        <div class="footer-cta-block">
+          <p>Dönüşümüne bugün başla.</p>
+          <a href="#contact" class="btn btn--primary">Ücretsiz Görüşme</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="mono">© 2025 Mehmet Çalık. Tüm hakları saklıdır.</span>
+        <span class="mono">Tasarım ile ❤️</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
